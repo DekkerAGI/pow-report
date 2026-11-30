@@ -1,5 +1,5 @@
 {
- "generated": "Sun Nov 29, 2026 · 1:27 PM PT",
+ "generated": "Sun Nov 29, 2026 · 6:54 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -34,7 +34,7 @@
     ]
    ],
    "note": "I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Nov 29 7:15 AM PT; weather Nov 29 1:05 PM PT; lifts last updated Nov 29 12:30 AM PT",
+   "updated": "Resort feed Nov 29 7:15 AM PT; weather Nov 29 6:47 PM PT; lifts last updated Nov 29 12:30 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Sun rain 37°F/33°F; Mon rain likely before 7am 37°F/33°F; Tue snow 35°F/29°F; Wed areas of freezing fog before 7am 37°F/31°F; Thu rain and snow 37°F/30°F; Fri a slight chance of rain and snow 37°F/29°F."
+   "_forecast": "Forecast: Mon rain likely before 7am 37°F/36°F; Tue snow 35°F/29°F; Wed areas of freezing fog before 7am 37°F/31°F; Thu rain and snow 37°F/30°F; Fri a slight chance of rain and snow between 10am and 4pm 37°F/29°F; Sat a slight chance of rain and snow 37°F/29°F."
   },
   {
    "id": "summit",
@@ -90,8 +90,8 @@
      "34°F"
     ]
    ],
-   "note": "Forecast: Sun rain 37°F/33°F; Mon rain likely before 7am 37°F/33°F; Tue snow 35°F/29°F; Wed areas of freezing fog before 7am 37°F/31°F; Thu rain and snow 37°F/30°F; Fri a slight chance of rain and snow 37°F/29°F. I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Nov 29 7:15 AM PT; weather Nov 29 1:05 PM PT; lifts last updated Nov 29 12:30 AM PT",
+   "note": "Forecast: Mon rain likely before 7am 37°F/36°F; Tue snow 35°F/29°F; Wed areas of freezing fog before 7am 37°F/31°F; Thu rain and snow 37°F/30°F; Fri a slight chance of rain and snow between 10am and 4pm 37°F/29°F; Sat a slight chance of rain and snow 37°F/29°F. I-90 bare and wet, no restrictions.",
+   "updated": "Resort feed Nov 29 7:15 AM PT; weather Nov 29 6:47 PM PT; lifts last updated Nov 29 12:30 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
