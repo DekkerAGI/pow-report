@@ -1,5 +1,5 @@
 {
- "generated": "Fri Dec 4, 2026 · 7:01 PM PT",
+ "generated": "Sat Dec 5, 2026 · 1:29 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "37°F"
+     "38°F"
     ]
    ],
-   "note": "I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 4 6:32 PM PT; lifts last updated Nov 30 9:23 AM PT",
+   "note": "I-90 bare and dry, no restrictions.",
+   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 5 1:29 PM PT; lifts last updated Nov 30 9:23 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Sat areas of fog before 1pm 38°F/28°F; Sun a chance of rain and snow after 4pm 36°F/30°F; Mon a chance of snow before 10am 36°F/33°F; Tue rain before 4pm 38°F/33°F; Wed rain and snow 36°F/33°F; Thu rain and snow 35°F/28°F."
+   "_forecast": "Forecast: Sat patchy fog 38°F/27°F; Sun patchy fog after 4pm 37°F/30°F; Mon rain and snow likely before 1pm 37°F/34°F; Tue rain before 4pm 40°F/34°F; Wed rain and snow 39°F/34°F; Thu rain and snow 37°F/29°F."
   },
   {
    "id": "summit",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "37°F"
+     "38°F"
     ]
    ],
-   "note": "Forecast: Sat areas of fog before 1pm 38°F/28°F; Sun a chance of rain and snow after 4pm 36°F/30°F; Mon a chance of snow before 10am 36°F/33°F; Tue rain before 4pm 38°F/33°F; Wed rain and snow 36°F/33°F; Thu rain and snow 35°F/28°F. I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 4 6:32 PM PT; lifts last updated Nov 30 9:23 AM PT",
+   "note": "Forecast: Sat patchy fog 38°F/27°F; Sun patchy fog after 4pm 37°F/30°F; Mon rain and snow likely before 1pm 37°F/34°F; Tue rain before 4pm 40°F/34°F; Wed rain and snow 39°F/34°F; Thu rain and snow 37°F/29°F. I-90 bare and dry, no restrictions.",
+   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 5 1:29 PM PT; lifts last updated Nov 30 9:23 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -158,7 +158,7 @@
     "https://www.mtbaker.us/snow-report/"
    ],
    "cams": [],
-   "warn": ""
+   "warn": "Heads up: Baker's own report is 1 days old. These numbers may be out of date; check the official link."
   },
   {
    "id": "stevens",
