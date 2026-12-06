@@ -1,5 +1,5 @@
 {
- "generated": "Sat Dec 5, 2026 · 6:41 PM PT",
+ "generated": "Sun Dec 6, 2026 · 1:29 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "35°F"
+     "31°F"
     ]
    ],
    "note": "I-90 bare and dry, no restrictions.",
-   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 5 6:40 PM PT; lifts last updated Nov 30 9:23 AM PT",
+   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 6 1:18 PM PT; lifts last updated Nov 30 9:23 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Sun patchy fog after 4pm 37°F/30°F; Mon rain and snow likely before 1pm 37°F/34°F; Tue rain before 4pm 40°F/34°F; Wed rain and snow 39°F/34°F; Thu rain and snow 37°F/29°F; Fri snow 30°F/28°F."
+   "_forecast": "Forecast: Sun patchy fog after 4pm 37°F/29°F; Mon a slight chance of snow before 7am 36°F/34°F; Tue rain 39°F/34°F; Wed rain 40°F/36°F; Thu rain likely before 10am 39°F/29°F; Fri snow 30°F/27°F."
   },
   {
    "id": "summit",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "35°F"
+     "31°F"
     ]
    ],
-   "note": "Forecast: Sun patchy fog after 4pm 37°F/30°F; Mon rain and snow likely before 1pm 37°F/34°F; Tue rain before 4pm 40°F/34°F; Wed rain and snow 39°F/34°F; Thu rain and snow 37°F/29°F; Fri snow 30°F/28°F. I-90 bare and dry, no restrictions.",
-   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 5 6:40 PM PT; lifts last updated Nov 30 9:23 AM PT",
+   "note": "Forecast: Sun patchy fog after 4pm 37°F/29°F; Mon a slight chance of snow before 7am 36°F/34°F; Tue rain 39°F/34°F; Wed rain 40°F/36°F; Thu rain likely before 10am 39°F/29°F; Fri snow 30°F/27°F. I-90 bare and dry, no restrictions.",
+   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 6 1:18 PM PT; lifts last updated Nov 30 9:23 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,13 +152,13 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, December 4, 2026 5:51 PM",
+   "updated": "Mt. Baker page, December 6, 2026 8:00 AM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
    ],
    "cams": [],
-   "warn": "Heads up: Baker's own report is 1 days old. These numbers may be out of date; check the official link."
+   "warn": ""
   },
   {
    "id": "stevens",
