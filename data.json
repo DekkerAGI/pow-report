@@ -1,5 +1,5 @@
 {
- "generated": "Sun Dec 6, 2026 · 1:29 PM PT",
+ "generated": "Sun Dec 6, 2026 · 6:50 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "31°F"
+     "29°F"
     ]
    ],
    "note": "I-90 bare and dry, no restrictions.",
-   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 6 1:18 PM PT; lifts last updated Nov 30 9:23 AM PT",
+   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 6 6:22 PM PT; lifts last updated Nov 30 9:23 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Sun patchy fog after 4pm 37°F/29°F; Mon a slight chance of snow before 7am 36°F/34°F; Tue rain 39°F/34°F; Wed rain 40°F/36°F; Thu rain likely before 10am 39°F/29°F; Fri snow 30°F/27°F."
+   "_forecast": "Forecast: Mon a slight chance of snow before 7am 36°F/37°F; Tue rain 39°F/34°F; Wed rain 40°F/36°F; Thu rain likely before 10am 39°F/29°F; Fri snow 30°F/27°F; Sat snow likely 31°F/27°F."
   },
   {
    "id": "summit",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "31°F"
+     "29°F"
     ]
    ],
-   "note": "Forecast: Sun patchy fog after 4pm 37°F/29°F; Mon a slight chance of snow before 7am 36°F/34°F; Tue rain 39°F/34°F; Wed rain 40°F/36°F; Thu rain likely before 10am 39°F/29°F; Fri snow 30°F/27°F. I-90 bare and dry, no restrictions.",
-   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 6 1:18 PM PT; lifts last updated Nov 30 9:23 AM PT",
+   "note": "Forecast: Mon a slight chance of snow before 7am 36°F/37°F; Tue rain 39°F/34°F; Wed rain 40°F/36°F; Thu rain likely before 10am 39°F/29°F; Fri snow 30°F/27°F; Sat snow likely 31°F/27°F. I-90 bare and dry, no restrictions.",
+   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 6 6:22 PM PT; lifts last updated Nov 30 9:23 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
