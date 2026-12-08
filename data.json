@@ -1,5 +1,5 @@
 {
- "generated": "Sun Dec 6, 2026 · 6:50 PM PT",
+ "generated": "Mon Dec 7, 2026 · 7:10 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "29°F"
+     "35°F"
     ]
    ],
-   "note": "I-90 bare and dry, no restrictions.",
-   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 6 6:22 PM PT; lifts last updated Nov 30 9:23 AM PT",
+   "note": "I-90 bare and wet, no restrictions.",
+   "updated": "Resort feed Dec 7 1:37 PM PT; weather Dec 7 6:45 PM PT; lifts last updated Nov 30 9:23 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Mon a slight chance of snow before 7am 36°F/37°F; Tue rain 39°F/34°F; Wed rain 40°F/36°F; Thu rain likely before 10am 39°F/29°F; Fri snow 30°F/27°F; Sat snow likely 31°F/27°F."
+   "_forecast": "Forecast: Tue rain before 10am 40°F/34°F; Wed rain 41°F/36°F; Thu rain before 1pm 39°F/29°F; Fri snow 31°F/27°F; Sat a chance of snow 30°F/28°F; Sun rain and snow 34°F/32°F."
   },
   {
    "id": "summit",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "29°F"
+     "35°F"
     ]
    ],
-   "note": "Forecast: Mon a slight chance of snow before 7am 36°F/37°F; Tue rain 39°F/34°F; Wed rain 40°F/36°F; Thu rain likely before 10am 39°F/29°F; Fri snow 30°F/27°F; Sat snow likely 31°F/27°F. I-90 bare and dry, no restrictions.",
-   "updated": "Resort feed Dec 3 8:31 AM PT; weather Dec 6 6:22 PM PT; lifts last updated Nov 30 9:23 AM PT",
+   "note": "Forecast: Tue rain before 10am 40°F/34°F; Wed rain 41°F/36°F; Thu rain before 1pm 39°F/29°F; Fri snow 31°F/27°F; Sat a chance of snow 30°F/28°F; Sun rain and snow 34°F/32°F. I-90 bare and wet, no restrictions.",
+   "updated": "Resort feed Dec 7 1:37 PM PT; weather Dec 7 6:45 PM PT; lifts last updated Nov 30 9:23 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,7 +152,7 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, December 6, 2026 8:00 AM",
+   "updated": "Mt. Baker page, December 7, 2026 8:41 AM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
