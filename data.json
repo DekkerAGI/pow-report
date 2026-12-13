@@ -1,5 +1,5 @@
 {
- "generated": "Sat Dec 12, 2026 · 9:22 PM PT",
+ "generated": "Sun Dec 13, 2026 · 1:16 AM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "29°F"
+     "30°F"
     ]
    ],
-   "note": "I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 12 3:24 PM PT; weather Dec 12 8:58 PM PT; lifts last updated Dec 12 10:34 AM PT",
+   "note": "I-90 snow and slush on the road, eastbound: Traction Tires Advised, Oversize Vehicles Prohibited.; westbound: Traction Tires Advised, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 12 3:24 PM PT; weather Dec 13 1:04 AM PT; lifts last updated Dec 12 10:34 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Sun rain and snow 37°F/35°F; Mon rain 39°F/30°F; Tue snow 32°F/25°F; Wed a 30 percent chance of snow after 4pm 33°F/29°F; Thu rain 37°F/32°F; Fri rain and snow 36°F/31°F."
+   "_forecast": "Forecast: Sun snow 37°F/35°F; Mon rain 39°F/30°F; Tue snow 32°F/26°F; Wed a 20 percent chance of snow after 10am 34°F/30°F; Thu snow likely 36°F/32°F; Fri rain and snow 36°F/31°F."
   },
   {
    "id": "summit",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "29°F"
+     "30°F"
     ]
    ],
-   "note": "Forecast: Sun rain and snow 37°F/35°F; Mon rain 39°F/30°F; Tue snow 32°F/25°F; Wed a 30 percent chance of snow after 4pm 33°F/29°F; Thu rain 37°F/32°F; Fri rain and snow 36°F/31°F. I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 12 3:24 PM PT; weather Dec 12 8:58 PM PT; lifts last updated Dec 12 10:34 AM PT",
+   "note": "Forecast: Sun snow 37°F/35°F; Mon rain 39°F/30°F; Tue snow 32°F/26°F; Wed a 20 percent chance of snow after 10am 34°F/30°F; Thu snow likely 36°F/32°F; Fri rain and snow 36°F/31°F. I-90 snow and slush on the road, eastbound: Traction Tires Advised, Oversize Vehicles Prohibited.; westbound: Traction Tires Advised, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 12 3:24 PM PT; weather Dec 13 1:04 AM PT; lifts last updated Dec 12 10:34 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -158,7 +158,7 @@
     "https://www.mtbaker.us/snow-report/"
    ],
    "cams": [],
-   "warn": ""
+   "warn": "Heads up: Baker's own report is 1 days old. These numbers may be out of date; check the official link."
   },
   {
    "id": "stevens",
