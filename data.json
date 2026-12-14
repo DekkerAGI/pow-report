@@ -1,5 +1,5 @@
 {
- "generated": "Sun Dec 13, 2026 · 8:35 PM PT",
+ "generated": "Mon Dec 14, 2026 · 1:40 AM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -34,7 +34,7 @@
     ]
    ],
    "note": "I-90 bare and wet with areas of standing water, no restrictions.",
-   "updated": "Resort feed Dec 13 7:44 AM PT; weather Dec 13 8:35 PM PT; lifts last updated Dec 13 7:29 AM PT",
+   "updated": "Resort feed Dec 13 7:44 AM PT; weather Dec 14 1:11 AM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Mon rain 39°F/30°F; Tue snow 32°F/27°F; Wed snow 34°F/30°F; Thu snow 36°F/33°F; Fri rain and snow 35°F/31°F; Sat snow 32°F/27°F."
+   "_forecast": "Forecast: Mon rain 39°F/30°F; Tue snow 32°F/27°F; Wed snow 34°F/30°F; Thu snow 36°F/33°F; Fri rain and snow 35°F/31°F; Sat snow 33°F/27°F."
   },
   {
    "id": "summit",
@@ -90,8 +90,8 @@
      "33°F"
     ]
    ],
-   "note": "Forecast: Mon rain 39°F/30°F; Tue snow 32°F/27°F; Wed snow 34°F/30°F; Thu snow 36°F/33°F; Fri rain and snow 35°F/31°F; Sat snow 32°F/27°F. I-90 bare and wet with areas of standing water, no restrictions.",
-   "updated": "Resort feed Dec 13 7:44 AM PT; weather Dec 13 8:35 PM PT; lifts last updated Dec 13 7:29 AM PT",
+   "note": "Forecast: Mon rain 39°F/30°F; Tue snow 32°F/27°F; Wed snow 34°F/30°F; Thu snow 36°F/33°F; Fri rain and snow 35°F/31°F; Sat snow 33°F/27°F. I-90 bare and wet with areas of standing water, no restrictions.",
+   "updated": "Resort feed Dec 13 7:44 AM PT; weather Dec 14 1:11 AM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -158,7 +158,7 @@
     "https://www.mtbaker.us/snow-report/"
    ],
    "cams": [],
-   "warn": ""
+   "warn": "Heads up: Baker's own report is 1 days old. These numbers may be out of date; check the official link."
   },
   {
    "id": "stevens",
