@@ -1,5 +1,5 @@
 {
- "generated": "Tue Dec 15, 2026 · 2:58 AM PT",
+ "generated": "Tue Dec 15, 2026 · 7:39 AM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "34°F"
+     "32°F"
     ]
    ],
-   "note": "I-90 snow, slush, and ice , eastbound: Traction Tires Advised, Oversize Vehicles Prohibited.; westbound: Traction Tires Advised, Oversize Vehicles Prohibited..",
-   "updated": "Resort feed Dec 14 8:30 AM PT; weather Dec 15 2:51 AM PT; lifts last updated Dec 13 7:29 AM PT",
+   "note": "I-90 compact snow and ice, eastbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited.; westbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 14 8:30 AM PT; weather Dec 15 7:27 AM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Tue snow 31°F/26°F; Wed snow likely 33°F/29°F; Thu rain 36°F/32°F; Fri snow 35°F/30°F; Sat snow 32°F/28°F; Sun snow 30°F/22°F."
+   "_forecast": "Forecast: Tue snow likely 33°F/24°F; Wed snow likely 33°F/29°F; Thu rain 36°F/32°F; Fri snow 35°F/30°F; Sat snow 32°F/28°F; Sun snow 30°F/22°F."
   },
   {
    "id": "summit",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "34°F"
+     "32°F"
     ]
    ],
-   "note": "Forecast: Tue snow 31°F/26°F; Wed snow likely 33°F/29°F; Thu rain 36°F/32°F; Fri snow 35°F/30°F; Sat snow 32°F/28°F; Sun snow 30°F/22°F. I-90 snow, slush, and ice , eastbound: Traction Tires Advised, Oversize Vehicles Prohibited.; westbound: Traction Tires Advised, Oversize Vehicles Prohibited..",
-   "updated": "Resort feed Dec 14 8:30 AM PT; weather Dec 15 2:51 AM PT; lifts last updated Dec 13 7:29 AM PT",
+   "note": "Forecast: Tue snow likely 33°F/24°F; Wed snow likely 33°F/29°F; Thu rain 36°F/32°F; Fri snow 35°F/30°F; Sat snow 32°F/28°F; Sun snow 30°F/22°F. I-90 compact snow and ice, eastbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited.; westbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 14 8:30 AM PT; weather Dec 15 7:27 AM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
