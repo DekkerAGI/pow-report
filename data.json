@@ -1,5 +1,5 @@
 {
- "generated": "Wed Dec 16, 2026 · 1:36 AM PT",
+ "generated": "Wed Dec 16, 2026 · 1:55 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -22,19 +22,19 @@
     ],
     [
      "Season total",
-     "23 in"
+     "24 in"
     ],
     [
      "New snow 24h",
-     "2 in"
+     "1 in"
     ],
     [
      "Temp (pass)",
-     "30°F"
+     "31°F"
     ]
    ],
-   "note": "I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 15 8:31 AM PT; weather Dec 16 1:27 AM PT; lifts last updated Dec 13 7:29 AM PT",
+   "note": "I-90 bare and wet, dry in places, no restrictions.",
+   "updated": "Resort feed Dec 16 8:17 AM PT; weather Dec 16 1:33 PM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Wed snow 32°F/30°F; Thu snow likely 35°F/32°F; Fri rain and snow 35°F/29°F; Sat snow 31°F/25°F; Sun snow 28°F/21°F; Mon a chance of snow 26°F/17°F."
+   "_forecast": "Forecast: Wed snow 32°F/30°F; Thu rain and snow likely 35°F/32°F; Fri rain and snow 35°F/29°F; Sat snow 31°F/27°F; Sun snow 29°F/22°F; Mon snow likely 27°F/18°F."
   },
   {
    "id": "summit",
@@ -75,23 +75,23 @@
     ],
     [
      "Base depth",
-     "9 in"
+     "8 in"
     ],
     [
      "Season total",
-     "22 in"
+     "23 in"
     ],
     [
      "New snow 24h",
-     "2 in"
+     "1 in"
     ],
     [
      "Temp (pass)",
-     "30°F"
+     "31°F"
     ]
    ],
-   "note": "Forecast: Wed snow 32°F/30°F; Thu snow likely 35°F/32°F; Fri rain and snow 35°F/29°F; Sat snow 31°F/25°F; Sun snow 28°F/21°F; Mon a chance of snow 26°F/17°F. I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 15 8:31 AM PT; weather Dec 16 1:27 AM PT; lifts last updated Dec 13 7:29 AM PT",
+   "note": "Forecast: Wed snow 32°F/30°F; Thu rain and snow likely 35°F/32°F; Fri rain and snow 35°F/29°F; Sat snow 31°F/27°F; Sun snow 29°F/22°F; Mon snow likely 27°F/18°F. I-90 bare and wet, dry in places, no restrictions.",
+   "updated": "Resort feed Dec 16 8:17 AM PT; weather Dec 16 1:33 PM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
