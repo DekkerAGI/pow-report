@@ -1,5 +1,5 @@
 {
- "generated": "Tue Dec 15, 2026 · 10:47 PM PT",
+ "generated": "Wed Dec 16, 2026 · 1:36 AM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "32°F"
+     "30°F"
     ]
    ],
    "note": "I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 15 8:31 AM PT; weather Dec 15 10:23 PM PT; lifts last updated Dec 13 7:29 AM PT",
+   "updated": "Resort feed Dec 15 8:31 AM PT; weather Dec 16 1:27 AM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "32°F"
+     "30°F"
     ]
    ],
    "note": "Forecast: Wed snow 32°F/30°F; Thu snow likely 35°F/32°F; Fri rain and snow 35°F/29°F; Sat snow 31°F/25°F; Sun snow 28°F/21°F; Mon a chance of snow 26°F/17°F. I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 15 8:31 AM PT; weather Dec 15 10:23 PM PT; lifts last updated Dec 13 7:29 AM PT",
+   "updated": "Resort feed Dec 15 8:31 AM PT; weather Dec 16 1:27 AM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -158,7 +158,7 @@
     "https://www.mtbaker.us/snow-report/"
    ],
    "cams": [],
-   "warn": ""
+   "warn": "Heads up: Baker's own report is 1 days old. These numbers may be out of date; check the official link."
   },
   {
    "id": "stevens",
