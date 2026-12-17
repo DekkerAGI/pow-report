@@ -1,5 +1,5 @@
 {
- "generated": "Wed Dec 16, 2026 · 1:55 PM PT",
+ "generated": "Wed Dec 16, 2026 · 5:54 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "31°F"
+     "30°F"
     ]
    ],
-   "note": "I-90 bare and wet, dry in places, no restrictions.",
-   "updated": "Resort feed Dec 16 8:17 AM PT; weather Dec 16 1:33 PM PT; lifts last updated Dec 13 7:29 AM PT",
+   "note": "I-90 snow and slush on roadway, eastbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited.; westbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 16 8:17 AM PT; weather Dec 16 5:44 PM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "31°F"
+     "30°F"
     ]
    ],
-   "note": "Forecast: Wed snow 32°F/30°F; Thu rain and snow likely 35°F/32°F; Fri rain and snow 35°F/29°F; Sat snow 31°F/27°F; Sun snow 29°F/22°F; Mon snow likely 27°F/18°F. I-90 bare and wet, dry in places, no restrictions.",
-   "updated": "Resort feed Dec 16 8:17 AM PT; weather Dec 16 1:33 PM PT; lifts last updated Dec 13 7:29 AM PT",
+   "note": "Forecast: Wed snow 32°F/30°F; Thu rain and snow likely 35°F/32°F; Fri rain and snow 35°F/29°F; Sat snow 31°F/27°F; Sun snow 29°F/22°F; Mon snow likely 27°F/18°F. I-90 snow and slush on roadway, eastbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited.; westbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 16 8:17 AM PT; weather Dec 16 5:44 PM PT; lifts last updated Dec 13 7:29 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,13 +152,13 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, December 15, 2026 3:55 PM",
+   "updated": "Mt. Baker page, December 16, 2026 1:47 PM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
    ],
    "cams": [],
-   "warn": "Heads up: Baker's own report is 1 days old. These numbers may be out of date; check the official link."
+   "warn": ""
   },
   {
    "id": "stevens",
