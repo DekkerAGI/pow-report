@@ -1,12 +1,12 @@
 {
- "generated": "Wed Dec 23, 2026 · 11:41 AM PT",
+ "generated": "Wed Dec 23, 2026 · 5:47 PM PT",
  "resorts": [
   {
    "id": "alpental",
    "name": "Alpental",
    "sub": "Snoqualmie Pass, WA",
-   "status": "OPEN",
-   "tone": "open",
+   "status": "CLOSED",
+   "tone": "closed",
    "stats": [
     [
      "Lifts open",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "26°F"
+     "24°F"
     ]
    ],
-   "note": "I-90 bare and dry., no restrictions.",
-   "updated": "Resort feed Dec 23 10:16 AM PT; weather Dec 23 11:24 AM PT",
+   "note": "I-90 bare and dry, no restrictions.",
+   "updated": "Resort feed Dec 23 5:01 PM PT; weather Dec 23 5:36 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -62,16 +62,16 @@
    "id": "summit",
    "name": "Summit at Snoqualmie",
    "sub": "Summit West, Silver Fir, Summit Central",
-   "status": "OPEN",
-   "tone": "open",
+   "status": "CLOSED",
+   "tone": "closed",
    "stats": [
     [
      "Lifts open",
-     "12 of 19"
+     "0 of 19"
     ],
     [
      "Trails open",
-     "46 of 78"
+     "0 of 78"
     ],
     [
      "Base depth",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "26°F"
+     "24°F"
     ]
    ],
-   "note": "Forecast: Wed snow likely 30°F/28°F; Thu snow 32°F/30°F; Fri snow 33°F/28°F; Sat snow 31°F/29°F; Sun a 50 percent chance of snow 34°F/30°F; Mon a chance of snow 32°F/29°F. I-90 bare and dry., no restrictions.",
-   "updated": "Resort feed Dec 23 10:16 AM PT; weather Dec 23 11:24 AM PT",
+   "note": "Forecast: Wed snow likely 30°F/28°F; Thu snow 32°F/30°F; Fri snow 33°F/28°F; Sat snow 31°F/29°F; Sun a 50 percent chance of snow 34°F/30°F; Mon a chance of snow 32°F/29°F. I-90 bare and dry, no restrictions.",
+   "updated": "Resort feed Dec 23 5:01 PM PT; weather Dec 23 5:36 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,7 +152,7 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, December 23, 2026 11:10 AM",
+   "updated": "Mt. Baker page, December 23, 2026 3:35 PM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
