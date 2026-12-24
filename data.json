@@ -1,12 +1,12 @@
 {
- "generated": "Wed Dec 23, 2026 · 5:47 PM PT",
+ "generated": "Thu Dec 24, 2026 · 11:39 AM PT",
  "resorts": [
   {
    "id": "alpental",
    "name": "Alpental",
    "sub": "Snoqualmie Pass, WA",
-   "status": "CLOSED",
-   "tone": "closed",
+   "status": "OPEN",
+   "tone": "open",
    "stats": [
     [
      "Lifts open",
@@ -18,23 +18,23 @@
     ],
     [
      "Base depth",
-     "37 in"
+     "47 in"
     ],
     [
      "Season total",
-     "70 in"
+     "82 in"
     ],
     [
      "New snow 24h",
-     "0 in"
+     "12 in"
     ],
     [
      "Temp (pass)",
      "24°F"
     ]
    ],
-   "note": "I-90 bare and dry, no restrictions.",
-   "updated": "Resort feed Dec 23 5:01 PM PT; weather Dec 23 5:36 PM PT",
+   "note": "I-90 compact snow and ice, eastbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited.; westbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 24 10:21 AM PT; weather Dec 24 11:37 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,42 +56,42 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Wed snow likely 30°F/28°F; Thu snow 32°F/30°F; Fri snow 33°F/28°F; Sat snow 31°F/29°F; Sun a 50 percent chance of snow 34°F/30°F; Mon a chance of snow 32°F/29°F."
+   "_forecast": "Forecast: Thu snow before 1pm 32°F/29°F; Fri snow 34°F/27°F; Sat snow 32°F/29°F; Sun a 40 percent chance of snow before 10am 34°F/30°F; Mon a 40 percent chance of snow 33°F/29°F; Tue snow 33°F/30°F."
   },
   {
    "id": "summit",
    "name": "Summit at Snoqualmie",
    "sub": "Summit West, Silver Fir, Summit Central",
-   "status": "CLOSED",
-   "tone": "closed",
+   "status": "OPEN",
+   "tone": "open",
    "stats": [
     [
      "Lifts open",
-     "0 of 19"
+     "2 of 19"
     ],
     [
      "Trails open",
-     "0 of 78"
+     "21 of 78"
     ],
     [
      "Base depth",
-     "38 in"
+     "42 in"
     ],
     [
      "Season total",
-     "68 in"
+     "77 in"
     ],
     [
      "New snow 24h",
-     "0 in"
+     "9 in"
     ],
     [
      "Temp (pass)",
      "24°F"
     ]
    ],
-   "note": "Forecast: Wed snow likely 30°F/28°F; Thu snow 32°F/30°F; Fri snow 33°F/28°F; Sat snow 31°F/29°F; Sun a 50 percent chance of snow 34°F/30°F; Mon a chance of snow 32°F/29°F. I-90 bare and dry, no restrictions.",
-   "updated": "Resort feed Dec 23 5:01 PM PT; weather Dec 23 5:36 PM PT",
+   "note": "Forecast: Thu snow before 1pm 32°F/29°F; Fri snow 34°F/27°F; Sat snow 32°F/29°F; Sun a 40 percent chance of snow before 10am 34°F/30°F; Mon a 40 percent chance of snow 33°F/29°F; Tue snow 33°F/30°F. I-90 compact snow and ice, eastbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited.; westbound: Chains required on all vehicles except all wheel drive, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 24 10:21 AM PT; weather Dec 24 11:37 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,7 +152,7 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, December 23, 2026 3:35 PM",
+   "updated": "Mt. Baker page, December 24, 2026 8:29 AM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
