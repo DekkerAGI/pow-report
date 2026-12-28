@@ -1,24 +1,24 @@
 {
- "generated": "Sun Dec 27, 2026 · 5:36 PM PT",
+ "generated": "Mon Dec 28, 2026 · 3:30 PM PT (some sources failed; showing last known values)",
  "resorts": [
   {
    "id": "alpental",
    "name": "Alpental",
    "sub": "Snoqualmie Pass, WA",
-   "status": "CLOSED",
-   "tone": "closed",
+   "status": "OPEN",
+   "tone": "open",
    "stats": [
     [
      "Lifts open",
-     "0 of 6"
+     "4 of 6"
     ],
     [
      "Trails open",
-     "0 of 22"
+     "17 of 22"
     ],
     [
      "Base depth",
-     "55 in"
+     "53 in"
     ],
     [
      "Season total",
@@ -26,15 +26,15 @@
     ],
     [
      "New snow 24h",
-     "6 in"
+     "0 in"
     ],
     [
      "Temp (pass)",
      "32°F"
     ]
    ],
-   "note": "I-90 bare and dry, wet in places, no restrictions.",
-   "updated": "Resort feed Dec 27 4:00 PM PT; weather Dec 27 5:33 PM PT",
+   "note": "I-90 bare and wet, no restrictions.",
+   "updated": "Resort feed Dec 28 2:51 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -62,36 +62,36 @@
    "id": "summit",
    "name": "Summit at Snoqualmie",
    "sub": "Summit West, Silver Fir, Summit Central",
-   "status": "CLOSED",
-   "tone": "closed",
+   "status": "OPEN",
+   "tone": "open",
    "stats": [
     [
      "Lifts open",
-     "0 of 19"
+     "10 of 19"
     ],
     [
      "Trails open",
-     "0 of 78"
+     "41 of 78"
     ],
     [
      "Base depth",
-     "49 in"
+     "53 in"
     ],
     [
      "Season total",
-     "89 in"
+     "96 in"
     ],
     [
      "New snow 24h",
-     "3 in"
+     "0 in"
     ],
     [
      "Temp (pass)",
      "32°F"
     ]
    ],
-   "note": "Forecast: Mon a 10 percent chance of snow after 4pm 34°F/29°F; Tue snow 34°F/29°F; Wed snow likely before 1pm 34°F/29°F; Thu a 50 percent chance of snow 34°F/28°F; Fri a chance of snow 34°F/29°F; Sat a chance of snow 33°F/28°F. I-90 bare and dry, wet in places, no restrictions.",
-   "updated": "Resort feed Dec 27 4:00 PM PT; weather Dec 27 5:33 PM PT",
+   "note": "I-90 bare and wet, no restrictions.",
+   "updated": "Resort feed Dec 28 2:51 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,7 +152,7 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, December 27, 2026 2:29 PM",
+   "updated": "Mt. Baker page, December 28, 2026 2:58 PM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
