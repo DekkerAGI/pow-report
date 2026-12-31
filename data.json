@@ -1,5 +1,5 @@
 {
- "generated": "Wed Dec 30, 2026 · 3:41 PM PT",
+ "generated": "Wed Dec 30, 2026 · 5:53 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -10,11 +10,11 @@
    "stats": [
     [
      "Lifts open",
-     "3 of 6"
+     "0 of 6"
     ],
     [
      "Trails open",
-     "11 of 22"
+     "0 of 22"
     ],
     [
      "Base depth",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "33°F"
+     "32°F"
     ]
    ],
-   "note": "I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 30 3:00 PM PT; weather Dec 30 3:28 PM PT",
+   "note": "I-90 snow and slush, eastbound: Traction Tires Advised, Oversize Vehicles Prohibited.; westbound: Traction Tires Advised, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 30 5:52 PM PT; weather Dec 30 5:39 PM PT; lifts last updated Dec 30 5:49 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Wed rain and snow likely 34°F/25°F; Thu partly sunny 32°F/23°F; Fri partly sunny 33°F/24°F; Sat partly sunny 32°F/25°F; Sun snow 31°F/25°F; Mon snow likely 32°F/28°F."
+   "_forecast": "Forecast: Wed a chance of rain and snow 34°F/25°F; Thu partly sunny 32°F/23°F; Fri partly sunny 33°F/24°F; Sat partly sunny 32°F/25°F; Sun snow 31°F/25°F; Mon snow likely 32°F/28°F."
   },
   {
    "id": "summit",
@@ -67,11 +67,11 @@
    "stats": [
     [
      "Lifts open",
-     "10 of 19"
+     "8 of 19"
     ],
     [
      "Trails open",
-     "50 of 78"
+     "28 of 78"
     ],
     [
      "Base depth",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "33°F"
+     "32°F"
     ]
    ],
-   "note": "Forecast: Wed rain and snow likely 34°F/25°F; Thu partly sunny 32°F/23°F; Fri partly sunny 33°F/24°F; Sat partly sunny 32°F/25°F; Sun snow 31°F/25°F; Mon snow likely 32°F/28°F. I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Dec 30 3:00 PM PT; weather Dec 30 3:28 PM PT",
+   "note": "Forecast: Wed a chance of rain and snow 34°F/25°F; Thu partly sunny 32°F/23°F; Fri partly sunny 33°F/24°F; Sat partly sunny 32°F/25°F; Sun snow 31°F/25°F; Mon snow likely 32°F/28°F. I-90 snow and slush, eastbound: Traction Tires Advised, Oversize Vehicles Prohibited.; westbound: Traction Tires Advised, Oversize Vehicles Prohibited..",
+   "updated": "Resort feed Dec 30 5:52 PM PT; weather Dec 30 5:39 PM PT; lifts last updated Dec 30 5:49 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
