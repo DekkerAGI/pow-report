@@ -1,5 +1,5 @@
 {
- "generated": "Wed Dec 30, 2026 · 5:53 PM PT",
+ "generated": "Thu Dec 31, 2026 · 12:40 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -10,31 +10,31 @@
    "stats": [
     [
      "Lifts open",
-     "0 of 6"
+     "6 of 6"
     ],
     [
      "Trails open",
-     "0 of 22"
+     "22 of 22"
     ],
     [
      "Base depth",
-     "53 in"
+     "50 in"
     ],
     [
      "Season total",
-     "104 in"
+     "105 in"
     ],
     [
      "New snow 24h",
-     "4 in"
+     "1 in"
     ],
     [
      "Temp (pass)",
-     "32°F"
+     "33°F"
     ]
    ],
-   "note": "I-90 snow and slush, eastbound: Traction Tires Advised, Oversize Vehicles Prohibited.; westbound: Traction Tires Advised, Oversize Vehicles Prohibited..",
-   "updated": "Resort feed Dec 30 5:52 PM PT; weather Dec 30 5:39 PM PT; lifts last updated Dec 30 5:49 PM PT",
+   "note": "I-90 bare and wet, no restrictions.",
+   "updated": "Resort feed Dec 31 11:14 AM PT; weather Dec 31 12:36 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Wed a chance of rain and snow 34°F/25°F; Thu partly sunny 32°F/23°F; Fri partly sunny 33°F/24°F; Sat partly sunny 32°F/25°F; Sun snow 31°F/25°F; Mon snow likely 32°F/28°F."
+   "_forecast": "Forecast: Thu mostly cloudy 32°F/22°F; Fri partly sunny 32°F/22°F; Sat mostly sunny 32°F/24°F; Sun snow 31°F/25°F; Mon snow 31°F/29°F; Tue rain and snow 35°F/33°F."
   },
   {
    "id": "summit",
@@ -67,31 +67,31 @@
    "stats": [
     [
      "Lifts open",
-     "8 of 19"
+     "9 of 19"
     ],
     [
      "Trails open",
-     "28 of 78"
+     "50 of 78"
     ],
     [
      "Base depth",
-     "53 in"
+     "49 in"
     ],
     [
      "Season total",
-     "100 in"
+     "101 in"
     ],
     [
      "New snow 24h",
-     "4 in"
+     "1 in"
     ],
     [
      "Temp (pass)",
-     "32°F"
+     "33°F"
     ]
    ],
-   "note": "Forecast: Wed a chance of rain and snow 34°F/25°F; Thu partly sunny 32°F/23°F; Fri partly sunny 33°F/24°F; Sat partly sunny 32°F/25°F; Sun snow 31°F/25°F; Mon snow likely 32°F/28°F. I-90 snow and slush, eastbound: Traction Tires Advised, Oversize Vehicles Prohibited.; westbound: Traction Tires Advised, Oversize Vehicles Prohibited..",
-   "updated": "Resort feed Dec 30 5:52 PM PT; weather Dec 30 5:39 PM PT; lifts last updated Dec 30 5:49 PM PT",
+   "note": "Forecast: Thu mostly cloudy 32°F/22°F; Fri partly sunny 32°F/22°F; Sat mostly sunny 32°F/24°F; Sun snow 31°F/25°F; Mon snow 31°F/29°F; Tue rain and snow 35°F/33°F. I-90 bare and wet, no restrictions.",
+   "updated": "Resort feed Dec 31 11:14 AM PT; weather Dec 31 12:36 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,7 +152,7 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, December 30, 2026 2:57 PM",
+   "updated": "Mt. Baker page, December 31, 2026 7:32 AM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
