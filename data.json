@@ -1,5 +1,5 @@
 {
- "generated": "Fri Jan 1, 2027 · 6:10 PM PT",
+ "generated": "Sat Jan 2, 2027 · 11:07 AM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -10,15 +10,15 @@
    "stats": [
     [
      "Lifts open",
-     "0 of 6"
+     "6 of 6"
     ],
     [
      "Trails open",
-     "0 of 22"
+     "22 of 22"
     ],
     [
      "Base depth",
-     "48 in"
+     "45 in"
     ],
     [
      "Season total",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "31°F"
+     "30°F"
     ]
    ],
-   "note": "I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Jan 1 4:00 PM PT; weather Jan 1 5:58 PM PT",
+   "note": "I-90 bare and dry, wet in places, no restrictions.",
+   "updated": "Resort feed Jan 2 10:40 AM PT; weather Jan 2 11:04 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Sat patchy freezing fog before 1pm 31°F/27°F; Sun snow 30°F/24°F; Mon snow 30°F/28°F; Tue snow likely before 10am 35°F/33°F; Wed rain before 7am 38°F/32°F; Thu rain and snow 37°F/32°F."
+   "_forecast": "Forecast: Sat patchy freezing fog before 4pm 32°F/26°F; Sun snow 30°F/24°F; Mon snow 29°F/27°F; Tue rain and snow 36°F/33°F; Wed rain and snow 38°F/33°F; Thu rain and snow 37°F/32°F."
   },
   {
    "id": "summit",
@@ -67,15 +67,15 @@
    "stats": [
     [
      "Lifts open",
-     "11 of 19"
+     "13 of 19"
     ],
     [
      "Trails open",
-     "76 of 78"
+     "75 of 78"
     ],
     [
      "Base depth",
-     "47 in"
+     "45 in"
     ],
     [
      "Season total",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "31°F"
+     "30°F"
     ]
    ],
-   "note": "Forecast: Sat patchy freezing fog before 1pm 31°F/27°F; Sun snow 30°F/24°F; Mon snow 30°F/28°F; Tue snow likely before 10am 35°F/33°F; Wed rain before 7am 38°F/32°F; Thu rain and snow 37°F/32°F. I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Jan 1 4:00 PM PT; weather Jan 1 5:58 PM PT",
+   "note": "Forecast: Sat patchy freezing fog before 4pm 32°F/26°F; Sun snow 30°F/24°F; Mon snow 29°F/27°F; Tue rain and snow 36°F/33°F; Wed rain and snow 38°F/33°F; Thu rain and snow 37°F/32°F. I-90 bare and dry, wet in places, no restrictions.",
+   "updated": "Resort feed Jan 2 10:40 AM PT; weather Jan 2 11:04 AM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,7 +152,7 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, January 1, 2027 3:20 PM",
+   "updated": "Mt. Baker page, January 2, 2027 6:41 AM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
