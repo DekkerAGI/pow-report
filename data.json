@@ -1,5 +1,5 @@
 {
- "generated": "Fri Jan 1, 2027 · 12:59 PM PT",
+ "generated": "Fri Jan 1, 2027 · 6:10 PM PT",
  "resorts": [
   {
    "id": "alpental",
@@ -10,11 +10,11 @@
    "stats": [
     [
      "Lifts open",
-     "6 of 6"
+     "0 of 6"
     ],
     [
      "Trails open",
-     "22 of 22"
+     "0 of 22"
     ],
     [
      "Base depth",
@@ -30,11 +30,11 @@
     ],
     [
      "Temp (pass)",
-     "34°F"
+     "31°F"
     ]
    ],
    "note": "I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Jan 1 12:55 PM PT; weather Jan 1 12:43 PM PT",
+   "updated": "Resort feed Jan 1 4:00 PM PT; weather Jan 1 5:58 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -56,7 +56,7 @@
      false
     ]
    ],
-   "_forecast": "Forecast: Fri partly sunny 32°F/22°F; Sat patchy freezing fog before 1pm 31°F/24°F; Sun snow 30°F/24°F; Mon snow 30°F/28°F; Tue snow likely before 10am 35°F/33°F; Wed rain 38°F/32°F."
+   "_forecast": "Forecast: Sat patchy freezing fog before 1pm 31°F/27°F; Sun snow 30°F/24°F; Mon snow 30°F/28°F; Tue snow likely before 10am 35°F/33°F; Wed rain before 7am 38°F/32°F; Thu rain and snow 37°F/32°F."
   },
   {
    "id": "summit",
@@ -87,11 +87,11 @@
     ],
     [
      "Temp (pass)",
-     "34°F"
+     "31°F"
     ]
    ],
-   "note": "Forecast: Fri partly sunny 32°F/22°F; Sat patchy freezing fog before 1pm 31°F/24°F; Sun snow 30°F/24°F; Mon snow 30°F/28°F; Tue snow likely before 10am 35°F/33°F; Wed rain 38°F/32°F. I-90 bare and wet, no restrictions.",
-   "updated": "Resort feed Jan 1 12:55 PM PT; weather Jan 1 12:43 PM PT",
+   "note": "Forecast: Sat patchy freezing fog before 1pm 31°F/27°F; Sun snow 30°F/24°F; Mon snow 30°F/28°F; Tue snow likely before 10am 35°F/33°F; Wed rain before 7am 38°F/32°F; Thu rain and snow 37°F/32°F. I-90 bare and wet, no restrictions.",
+   "updated": "Resort feed Jan 1 4:00 PM PT; weather Jan 1 5:58 PM PT",
    "link": [
     "Official mountain report",
     "https://www.summitatsnoqualmie.com/mountain-report"
@@ -152,7 +152,7 @@
     ]
    ],
    "note": "Baker's own report is stale, so these numbers are from its last update. Baker needs roughly 20 to 40 in of base plus a good forecast before opening. Check the official link for today.",
-   "updated": "Mt. Baker page, January 1, 2027 7:20 AM",
+   "updated": "Mt. Baker page, January 1, 2027 3:20 PM",
    "link": [
     "Official snow report",
     "https://www.mtbaker.us/snow-report/"
